@@ -1,0 +1,1 @@
+Ruiny pałacyku myśliwskiego, należącego do księcia [[Varren|Varrena]] położone w lasach na północny wschód od [[Wrota Baldura|Wrót Baldura]]. 

@@ -1,0 +1,1 @@
+Zamtuz we [[Wrota Baldura]]

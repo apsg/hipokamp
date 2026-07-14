@@ -40,4 +40,30 @@ CDN...
 CDN
 
 ### Neutralizacja Variela
+[[Niril]], [[Alli Stercora|Alli]], [[Sylvaren]] i [[Valerianus]] wyruszają na misję
+Niril z Allim dostają się do nowego ciała [[Variel Sintriel|Variela]], które gnom skaża własnym nasieniem.
+...
+
+## Aresztowania
+Dzień po akcji Variela Mors Aeterna zostaje zaatakowane przez straż miejską z Wrót Baldura. Działa ona na rozkaz księcia [[Varren|Varrena]] oraz komendanta straży, [[Matthius Scheideger|Scheidegera]]. [[Alex Mann]] oraz spora część personelu zostają aresztowani. Pozostali uciekają przez teleporty i chowają się w różnych miejscach.
+Pretekstem do aresztowań jest zabicie zdrajcy [[Lucjus Elenasto|Lucjusa]] i grabież jego dobytku (część dobytku została zabrana przez [[Sandovall Sierra Casca|Sandovalla]] do jego pokoi w siedzibie bractwa). Dało to pretekst siostrze Lucjusa, [[Lukrecja Elenasto|Lukrecji]], by wnioskować u księcia Varrena o aresztowanie członków bractwa i przeszukanie siedziby. 
+
+### Dwie wersje
+
+Dzieją się równolegle dwie akcje:
+
+### 1. wampir w porcie
+[[Sylvaren]], [[Valerianus]] i [[Niril]] wraz z kumplem tego ostatniego, [[Elarion Srebrny Liść|Elarionem]] poszukują Zielonego Berła. W międzyczasie w dokach we Wrotach Baldura trafiają na siedzibę nieumarłych z wampirem [[Xarthisius|Xarthiusem]] na czele, których unieszkodliwiają. 
+Następnie podejmują próbę odbicia członków Mors Aeterna z więzienia. Uwalniają [[Alex Mann|Manna]] oraz część personelu oraz odnajdują berło. 
+
+### 2. myśliwski pałacyk za Wrotami
+[[Alli Stercora]] podczas ewakuacji przez teleport z siedziby otrzymuje kontakt od [[Aduhei Wol neb Bezalen|Aduheja]] by skontaktować się z kobietą o smoczych tatuażach w zamtuzie [[Rozkosze u Rosy]]. Udaje się tam w towarzystwie [[Valerianus|Valerianusa]] oraz [[Sylvaren|Sylvarena]]
+Tam tancerka o smoczych tatuażach - będąca kontaktem Mors Aeterna - komunikuje się telepatycznie z Sylvarenem (przy okazji odkrywając jego prawdziwą tożsamość). Informuje o dwóch potencjalnych miejscach, gdzie jest wzmożona aktywność nieumarłych - magazyn w porcie we Wrotach oraz [[Ruiny Myśliwskiego Pałacyku]] na północ od Wrót. 
+Drużyna decyduje zbadać pałacyk. 
+Tam znajdują dwa potężne wampiry - rodzeństwo [[Ashara Piel]] i [[Larin Piel]] - oraz potężny krąg magiczny stanowiący dla nich ochronę. Jest tam też trup młodzieńca z pierścieniem z lilią i podkową. Wampiry zostają zabite, w piwnicach drużyna odnajduje dwoje dzieci - [[Ansel Tagir]] oraz [[Klara]]. Zabierają dzieci, ruiny pałacyku podpalają by unieszkodliwić krąg magiczny. Dzieci mówią o jeszcze trzeciej osobie, która ich przetrzymywała, o pani z dwojgiem oczu w różnych kolorach.
+Drużyna odstawia dzieci do Mors Aeterna. Kontaktuje się z [[Goran Brix|Goranem]], któremu zdają raport z wydarzeń. Goran zdaje się być zaskoczony sprzecznymi raportami, gdyż wcześniej został poinformowany o akcji w porcie. 
+
+### Splątanie wątków
+[[Alli Stercora]] oraz [[Sylvaren]] powracają do [[Zakątek wiecznej rozkoszy|Zakątku]], w którym odkrywają, że ktoś jest obecny w środku. Po przeszukaniu znajdują [[Niril|Nirila]] oraz drugie wersje [[Valerianus|Valerianusa]] i [[Sylvaren|Sylvarena]] w łaźni. Obie wersje Sylvarena zbliżają się do siebie, co skutkuje ich anihilacją, oba półelfy znikają. Pozostali skonfudowani postanawiają poczekać do następnego dnia ze sprawdzeniem co dalej. 
+Alli powraca do [[Rozkosze u Rosy|Zamtuza]], w którym pozostawił jedną z wersji [[Valerianus|Valerianusa]]. 
 

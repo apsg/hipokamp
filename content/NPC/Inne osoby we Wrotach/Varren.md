@@ -1,0 +1,1 @@
+Książę z [[Wrota Baldura|Wrót Baldura]], jedna z 3 najważniejszych osób w mieście
