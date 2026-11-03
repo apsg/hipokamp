@@ -95,6 +95,7 @@ Patrz: [[Atak na latające miasto elfów]]
 - wampir Hariger - niski atletyczny,
 - wampir ??? - wysoki łysy, 
 - nekromanta ?? - półelf
+
 W snach mieli księgę [[Krieger Alpinul]], próbują go wskrzesić, na razie w sposób nieudany. 
 
 [[Valerianus]] spotyka się z [[Ashara Piel]], która informuje go o [[Czarny monolit życia]], oraz o problemach współpracowników Kriegera z jego wskrzeszeniem. 
