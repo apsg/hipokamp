@@ -72,6 +72,30 @@ Drużyna w ramach przygotowań zostaje wysłana, by odebrać dawne długi [[Adu
 - 
 - 
 - 
-### Atak na miasto elfów
+## Atak na miasto elfów
 Dochodzi do decydującej bitwy. Siły Mors Aeterna wraz z pomocnikami dokonują ataku na latające miasto elfów i podejmują próbę zgładzenia [[Krieger Alpinul]]
 Patrz: [[Atak na latające miasto elfów]]
+
+## Po bitwie
+[[Sandovall Sierra Casca]] wraca poważnie ranny z [[Murghte]] wraz z nową żoną, [[Lyriana]]. Lyriana została oszukana przez szpiegów [[Czerwoni Magowie]] i wyposażona w amulet wycelowany w jej brata, [[Zaltar z Sultim]]. 
+
+[[Niril]] powraca z misji przenoszenia [[Nowy skarbiec Mors Aeterna]], którą wykonywał wraz z [[Dideryk]]. Ze skarbca zabiera się z nim w formie pchły pasażer na gapę - zmiennokształtny świadomy miecz [[Noctifer]].
+
+[[Valerianus]], [[Alli Stercora]] oraz [[Sylvarix]] odwiedzają [[Krypta Aduheja]], aby ..., po czym wracają do [[Zakątek wiecznej rozkoszy]] gdzie spotykają resztę towarzyszy. 
+
+[[Sylvarix]] udaje się [[Nowy skarbiec Mors Aeterna]] gdzie odnajduje informacje na temat artefaktu [[Czarny monolit życia]]
+
+### Sny Valerianusa
+[[Valerianus]] ma sny zsyłane przez [[Ashara Piel]]. W snach tych widzi 4 popleczników:
+- wampir Fritz  - gruby blondyn, 
+- wampir Hariger - niski atletyczny,
+- wampir ??? - wysoki łysy, 
+- nekromanta ?? - półelf
+W snach mieli księgę [[Krieger Alpinul]], próbują go wskrzesić, na razie w sposób nieudany. 
+
+[[Valerianus]] spotyka się z [[Ashara Piel]], która informuje go o [[Czarny monolit życia]], oraz o problemach współpracowników Kriegera z jego wskrzeszeniem. 
+
+### Na północ
+Drużyna postanawia ruszyć na poszukiwania [[Czarny monolit życia]]
+
+

@@ -17,3 +17,7 @@ W mieście dwa główne rody:
 - [[Rózgi]]
 - [[Padołki]]
 - [[Stare Gniazdo]]
+
+
+## Drugi akt
+[[Sandovall Sierra Casca]] zostaje wysłany do Murghte i doprowadza do odbicia miasta spod wpływów [[Czerwoni Magowie]]. Prawie przypłaca to życiem.
