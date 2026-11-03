@@ -19,7 +19,7 @@ Symbole Bractwa jest czaszka bez żuchwy, za którą widać jasny rozbłysk świ
 Podlega pod mistrza [[Alex Mann]]
 
 - [[Valerianus]]
-- [[Sylvaren]]
+- [[Sylvaren]] / [[Sylvarix]]
 - [[Alli Stercora]]
 - [[Niril]]
 - [[Sandovall Sierra Casca]]

@@ -67,3 +67,11 @@ Drużyna odstawia dzieci do Mors Aeterna. Kontaktuje się z [[Goran Brix|Goranem
 [[Alli Stercora]] oraz [[Sylvaren]] powracają do [[Zakątek wiecznej rozkoszy|Zakątku]], w którym odkrywają, że ktoś jest obecny w środku. Po przeszukaniu znajdują [[Niril|Nirila]] oraz drugie wersje [[Valerianus|Valerianusa]] i [[Sylvaren|Sylvarena]] w łaźni. Obie wersje Sylvarena zbliżają się do siebie, co skutkuje ich anihilacją, oba półelfy znikają. Pozostali skonfudowani postanawiają poczekać do następnego dnia ze sprawdzeniem co dalej. 
 Alli powraca do [[Rozkosze u Rosy|Zamtuza]], w którym pozostawił jedną z wersji [[Valerianus|Valerianusa]]. 
 
+### Dawne długi
+Drużyna w ramach przygotowań zostaje wysłana, by odebrać dawne długi [[Aduhei Wol neb Bezalen|Aduheja]]. Wykonują 3 zadania:
+- 
+- 
+- 
+### Atak na miasto elfów
+Dochodzi do decydującej bitwy. Siły Mors Aeterna wraz z pomocnikami dokonują ataku na latające miasto elfów i podejmują próbę zgładzenia [[Krieger Alpinul]]
+Patrz: [[Atak na latające miasto elfów]]
