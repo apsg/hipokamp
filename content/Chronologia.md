@@ -2,14 +2,14 @@
 Chronologia czyli dziejów spisanie 
 
 
-### Murghte
+## Murghte
 - Drużyna zostaje zebrana w siedzibie [[Mors Aeterna]] przy świątyni Helma w [[Skuld]] przez [[Alex Mann|Alexa Manna]]. Następnie wysłana do [[Murghte]]. W skład drużyny wchodzą:  [[Valerianus]], [[Taman]], [[Zaltar z Sultim|Zaltar]], [[Alli Stercora]]
 - Tam kontaktuje się z miejscowym łącznikiem [[Bernard vel Thiamal|Tiamalem]]
 - W okolicy rozpracowuje spisek [[Czerwoni Magowie|Czerwonych Magów]]
 - Do drużyny dokooptowany zostaje [[Wojciech]]
 - Wszystko się sypie, drużyna wraca do Skuld, skąd zostaje teleportowana i ostatecznie trafia do [[Zamost|Zamostu]]
 
-### Zamost
+## Zamost
 - Podtruta ekipa spotyka harfiarkę [[Sofija|Sofię]]. Szukając odtrutki trafia z nią do kieszonkowego świata.
 - Tam dziwni mieszkańcy leczą ekipę, ale w zamian oczekują rozprawienia się z potworem, który ich terroryzuje.
 - Okazuje się, że ich świat wszedł w kolizję ze światem kieszonkowym [[Krieger Alpinul|Kriegera Alpinula]], skąd trafiają różne obrzydlistwa, m.in. potworny wilk.
@@ -22,7 +22,7 @@ Chronologia czyli dziejów spisanie
 - Ekipa trafia w środek bitwy morskiej, tracąc w wodzie część ekwipunku i ledwo uchodząc z życiem. 
 - Wygrana bitwa morska, podróż do [[Wrota Baldura|Wrót Baldura]]
 
-### Wrota Baldura
+## Wrota Baldura
 
 CDN...
 
