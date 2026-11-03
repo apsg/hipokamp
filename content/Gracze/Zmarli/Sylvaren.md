@@ -10,4 +10,8 @@ Mag półelf. Specjalizuje się w magii iluzyjnej, ale ostatnio zaczyna całkiem
 
 Patrz również: [[Lyriana]]
 
+W wyniku zamieszania z duplikatami i portalami anihilował się. Został uratowany przed zagładą i zamieniony w drakonida (patrz: [[Sylvarix]])
+
+
 ![[sylvaren.png]]
+
