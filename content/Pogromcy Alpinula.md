@@ -4,10 +4,11 @@
 - 🛡️ [[Valerianus]]
 - 🗡️ [[Sandovall Sierra Casca]]
 - 🍂 [[Niril]]
-- 📖 [[Sylvaren]]
+- 📖 [[Sylvarix]]
 # Już nie
 
 - ☠️ 📖 [[Zaltar z Sultim]]
 - ☠️ [[Wojciech]]
 - ☠️ [[Taman]]
+- ☠️📖 [[Sylvaren]]
 - 
