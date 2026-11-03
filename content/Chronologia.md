@@ -63,15 +63,19 @@ Drużyna decyduje zbadać pałacyk.
 Tam znajdują dwa potężne wampiry - rodzeństwo [[Ashara Piel]] i [[Larin Piel]] - oraz potężny krąg magiczny stanowiący dla nich ochronę. Jest tam też trup młodzieńca z pierścieniem z lilią i podkową. Wampiry zostają zabite, w piwnicach drużyna odnajduje dwoje dzieci - [[Ansel Tagir]] oraz [[Klara]]. Zabierają dzieci, ruiny pałacyku podpalają by unieszkodliwić krąg magiczny. Dzieci mówią o jeszcze trzeciej osobie, która ich przetrzymywała, o pani z dwojgiem oczu w różnych kolorach.
 Drużyna odstawia dzieci do Mors Aeterna. Kontaktuje się z [[Goran Brix|Goranem]], któremu zdają raport z wydarzeń. Goran zdaje się być zaskoczony sprzecznymi raportami, gdyż wcześniej został poinformowany o akcji w porcie. 
 
-### Splątanie wątków
+## Splątanie wątków
 [[Alli Stercora]] oraz [[Sylvaren]] powracają do [[Zakątek wiecznej rozkoszy|Zakątku]], w którym odkrywają, że ktoś jest obecny w środku. Po przeszukaniu znajdują [[Niril|Nirila]] oraz drugie wersje [[Valerianus|Valerianusa]] i [[Sylvaren|Sylvarena]] w łaźni. Obie wersje Sylvarena zbliżają się do siebie, co skutkuje ich anihilacją, oba półelfy znikają. Pozostali skonfudowani postanawiają poczekać do następnego dnia ze sprawdzeniem co dalej. 
 Alli powraca do [[Rozkosze u Rosy|Zamtuza]], w którym pozostawił jedną z wersji [[Valerianus|Valerianusa]]. 
 
 ### Dawne długi
 Drużyna w ramach przygotowań zostaje wysłana, by odebrać dawne długi [[Aduhei Wol neb Bezalen|Aduheja]]. Wykonują 3 zadania:
-- 
-- 
-- 
+- Dług od magini ognia [[Serafina Vael]] - obiecuje ona wesprzeć Mors Aeterna w nadchodzącej bitwie
+- Dług od druida [[Ernil Cioran]] - uzyskują od niego potężnego drzewca (przejmuje go [[Omin Bren]])
+- Odzyskanie księgi od [[Anisa Kirte]] 
+
+Ponadto drużyna postanawia udać się do [[Darven]] by spotkać się z wampirem [[Ael Yanthus]]. Ma on dawne zatargi z Kriegerem i obiecuje również włączyć się do walki.
+Zdradza również informacje o innym wampirze, współpracowniku Kriegera, który ma przebywać w [[Candlekeep]]. Tym wampirem okazuje się [[Mircea Eliadel]].
+
 ## Atak na miasto elfów
 Dochodzi do decydującej bitwy. Siły Mors Aeterna wraz z pomocnikami dokonują ataku na latające miasto elfów i podejmują próbę zgładzenia [[Krieger Alpinul]]
 Patrz: [[Atak na latające miasto elfów]]
@@ -83,7 +87,7 @@ Patrz: [[Atak na latające miasto elfów]]
 
 [[Valerianus]], [[Alli Stercora]] oraz [[Sylvarix]] odwiedzają [[Krypta Aduheja]], aby ..., po czym wracają do [[Zakątek wiecznej rozkoszy]] gdzie spotykają resztę towarzyszy. 
 
-[[Sylvarix]] udaje się [[Nowy skarbiec Mors Aeterna]] gdzie odnajduje informacje na temat artefaktu [[Czarny monolit życia]]
+[[Sylvarix]] udaje się [[Nowy skarbiec Mors Aeterna]] gdzie odnajduje informacje na temat artefaktu [[Czarny monolit życia]]. Przy okazji Sylvarix poszukuje też informacji na temat nowej magii, oraz o 1000 sposobach na wywoływanie impotencji.
 
 ### Sny Valerianusa
 [[Valerianus]] ma sny zsyłane przez [[Ashara Piel]]. W snach tych widzi 4 popleczników:
